@@ -1,0 +1,10 @@
+name: garnet-steam
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Steamworks platform services provider (flat C ABI dynamic loader, achievements, stats, Steam Cloud, rich presence, DLC, Steam Deck) for Garnet
+
+dependencies:
+  garnet-services:
+    github: garnet-engine/services
+    branch: main
